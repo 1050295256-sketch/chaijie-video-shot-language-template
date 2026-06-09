@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆解：视频镜头语言模板"
+  short_description: "拆解20秒短视频镜头语言并生成复刻提示词"
+  default_prompt: "Use $chaijie-video-shot-language-template to analyze this short video and output copy-ready Seedance and Grok visual shot-language prompts."
