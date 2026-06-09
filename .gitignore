@@ -1,0 +1,7 @@
+work/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+.DS_Store
